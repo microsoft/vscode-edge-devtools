@@ -681,7 +681,7 @@
         "@typescript-eslint/eslint-plugin": "8.72.0",
         "@typescript-eslint/parser": "8.72.0",
         "@vscode/extension-telemetry": "1.5.2",
-        "@vscode/vsce": "^3.9.2",
+        "@vscode/vsce": "^4.1.1",
         "bufferutil": "4.1.0",
         "copy-webpack-plugin": "14.0.0",
         "eslint": "9.39.5",
